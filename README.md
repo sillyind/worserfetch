@@ -21,23 +21,28 @@ a silly little system information tool written in Python.
 - procps-ng
 
 ## usage
-if running from py file\
-```bash
-python listpackm.py```
 
-if running from binary
+**if running from a Python file:**
 
 ```bash
-chmod +x ./worserfetch```
+python listpackm.py
+```
 
-# extra stuff
-it makes files depending on what is it
+**if running from a binary:**
 
-specifically:
+```bash
+chmod +x ./worserfetch
+./worserfetch
+```
 
-python version\
-uptime\
-amount of packages\
+## extra stuff
 
-# note
-the package function is designed only to work in pacman, however it can be adapted
+the program creates `.txt` files to store certain information, specifically:
+
+- Python version
+- system uptime
+- installed package count
+
+## note
+
+the package counter currently supports pacman only. however, it can be adapted to support other package managers.
